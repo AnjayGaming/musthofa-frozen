@@ -26,3 +26,5 @@ Versi awal menyimpan satu dokumen keadaan aplikasi pada `shop_settings.app_state
 
 ## Deployment
 Build production menggunakan Netlify dengan `npm run build` dan direktori publikasi `dist`. Environment variables Supabase harus tersedia pada konteks build.
+
+<!-- Netlify redeploy trigger: Supabase environment variables configured. -->
