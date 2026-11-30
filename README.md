@@ -23,3 +23,6 @@ Isi `.env.local` dengan URL dan publishable key project Supabase Musthofa Frozen
 
 ## Catatan teknis
 Versi awal menyimpan satu dokumen keadaan aplikasi pada `shop_settings.app_state` untuk sinkronisasi MVP. Tabel relasional lain tetap tersedia untuk pemisahan transaksi/inventaris lebih lanjut. Pencadangan manual tersedia melalui ekspor JSON; backup terjadwal/Telegram belum diimplementasikan.
+
+## Deployment
+Build production menggunakan Netlify dengan `npm run build` dan direktori publikasi `dist`. Environment variables Supabase harus tersedia pada konteks build.
